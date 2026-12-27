@@ -12,8 +12,8 @@ Uporządkowane zamówienie na elementy z blachy powlekanej wraz z wizualizacją 
 | Pozycja | Profil | Długość | Ilość |
 | --- | --- | ---: | ---: |
 | 1 | L, 20 × 25 mm | 2500 mm | 8 szt. |
-| 2 | Z zawinięciem, 300 + 15 mm | 2700 mm | 4 szt. |
+| 2 | Płaskownik — zaklepany bok, 300 + 15 mm | 2700 mm | 4 szt. |
 
 Obie pozycje: blacha powlekana 0,7 mm, kolor RAL 7016 mat. Łącznie 12 szt.
 
-Rysunki są poglądowe i nie zachowują skali. Przed produkcją należy potwierdzić promień gięcia, tolerancje oraz sposób wymiarowania profilu z zawinięciem.
+Bok w pozycji 2 jest zawinięty i zaklepany na odcinku 15 mm. Na wizualizacji zawinięta krawędź jest równoległa do głównego płaskownika, z prześwitem równym jednej grubości linii. Rysunki są poglądowe i nie zachowują skali; przed produkcją należy potwierdzić promień gięcia i tolerancje.
